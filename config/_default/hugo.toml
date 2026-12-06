@@ -17,6 +17,8 @@ defaultContentLanguageInSubdir = false
 
 copyRight = "Copyright (c) 2020-2026 Thulite"
 
+sectionPagesMenu = 'main'
+
 [build.buildStats]
 enable = true
 

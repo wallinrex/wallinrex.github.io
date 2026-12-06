@@ -4,7 +4,7 @@ description: ""
 summary: ""
 date: 2026-12-04T14:23:19-06:00
 lastmod: 2026-12-04T14:23:19-06:00
-draft: true
+draft: false
 params:
   seo:
     title: "" # custom title (optional)
@@ -12,3 +12,6 @@ params:
     canonical: "" # custom canonical URL (optional)
     robots: "" # custom robot tags (optional)
 ---
+
+What if I put some text here?
+Okay, is this page working properly now?

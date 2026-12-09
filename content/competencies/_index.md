@@ -15,3 +15,4 @@ params:
 
 What if I put some text here?
 Okay, is this page working properly now?
+It would appear so

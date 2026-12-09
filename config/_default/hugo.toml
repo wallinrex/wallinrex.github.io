@@ -19,7 +19,10 @@ copyRight = "Copyright (c) 2020-2026 Thulite"
 
 sectionPagesMenu = 'main'
 
+[build]
 [build.buildStats]
+enable = true
+[build.cleanDestinationDir]
 enable = true
 
 [outputs]

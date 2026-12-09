@@ -1,9 +1,9 @@
 ---
-title: "Engineering"
-description: "How I fulfilled the Engineering competency"
+title: "Basic Competencies"
+description: ""
 summary: ""
-date: 2026-12-04T14:24:46-06:00
-lastmod: 2026-12-04T14:24:46-06:00
+date: 2026-12-08T20:51:42-06:00
+lastmod: 2026-12-08T20:51:42-06:00
 draft: false
 params:
   seo:
@@ -13,6 +13,4 @@ params:
     robots: "" # custom robot tags (optional)
 ---
 
-## Engineering
-
-This is where I describe all the tools I used and that kind of thing.
+These competencies, along with professionalism, are required to pass the class.

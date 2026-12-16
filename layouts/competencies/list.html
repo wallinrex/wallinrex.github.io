@@ -1,0 +1,27 @@
+{{ define "main" }}
+<div class="row justify-content-center">
+  <div class="col-md-12 col-lg-10 col-xl-8">
+    <article>
+      <h1 class="text-center">{{ .Title }}</h1>
+      {{ with .Content }}<div class="text-center">{{ . }}</div>{{ end }}
+      {{ range .Sections }}
+        <h2 class="mt-5"><a class="text-reset text-decoration-none" href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ template "competency-cards" .RegularPages }}
+      {{ end }}
+      {{ template "competency-cards" .RegularPages }}
+    </article>
+  </div>
+</div>
+{{ end }}
+
+{{ define "competency-cards" }}
+<div class="card-list">
+  {{ range . }}
+  <div class="card my-3">
+    <div class="card-body">
+      <a class="stretched-link" href="{{ .RelPermalink }}">{{ .LinkTitle }} &rarr;</a>
+    </div>
+  </div>
+  {{ end }}
+</div>
+{{ end }}

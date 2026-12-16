@@ -4,7 +4,8 @@ description: ""
 summary: ""
 date: 2026-12-08T21:15:00-06:00
 lastmod: 2026-12-08T21:15:00-06:00
-draft: true
+draft: false
+weight: 4
 params:
   seo:
     title: "" # custom title (optional)

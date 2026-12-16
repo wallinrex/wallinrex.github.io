@@ -5,6 +5,7 @@ summary: ""
 date: 2026-12-08T20:51:42-06:00
 lastmod: 2026-12-08T20:51:42-06:00
 draft: false
+weight: 10
 params:
   seo:
     title: "" # custom title (optional)

@@ -4,7 +4,8 @@ description: ""
 summary: ""
 date: 2026-12-08T21:16:18-06:00
 lastmod: 2026-12-08T21:16:18-06:00
-draft: true
+draft: false
+weight: 8
 params:
   seo:
     title: "" # custom title (optional)
@@ -12,3 +13,5 @@ params:
     canonical: "" # custom canonical URL (optional)
     robots: "" # custom robot tags (optional)
 ---
+
+For mock testing- tailor data towards specific tests, eg search or testing use of synonym bank

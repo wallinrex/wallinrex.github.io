@@ -4,7 +4,8 @@ description: ""
 summary: ""
 date: 2026-12-08T21:16:30-06:00
 lastmod: 2026-12-08T21:16:30-06:00
-draft: true
+draft: false
+weight: 5
 params:
   seo:
     title: "" # custom title (optional)
@@ -14,3 +15,5 @@ params:
 ---
 
 Even more testing here...
+Accessibility- colors, contrast, fonts, layout, keyboard navigation, wave tool analysis, etc.
+Keely did screen-reader support, so don't do that.

@@ -12,7 +12,6 @@ params:
     robots: "" # custom robot tags (optional)
 ---
 
-## Can I Type Here?
+## Demonstration of Competencies
 
-This is text that is going on the main page of the site.
-I'm not sure how to get rid of the other stuff on this page yet, but this seems to be working.
+This site contains prose demonstrating my fulfillment of course competencies for CSC 324 at Grinnell College

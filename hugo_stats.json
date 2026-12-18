@@ -232,9 +232,10 @@
     "ids": [
       "TableOfContents",
       "buttonColorMode",
-      "can-i-type-here",
       "collaboration",
+      "demonstration-of-competencies",
       "doks-docs-nav",
+      "domain-specific-architecture",
       "evaluation",
       "h-rh-i-0",
       "h-rh-i-1",
@@ -262,7 +263,8 @@
       "socialMenu",
       "testing-infrastructure",
       "testing-strategies",
-      "toc"
+      "toc",
+      "user-interface-design"
     ]
   }
 }

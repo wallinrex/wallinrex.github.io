@@ -12,7 +12,3 @@ params:
     canonical: "" # custom canonical URL (optional)
     robots: "" # custom robot tags (optional)
 ---
-
-What if I put some text here?
-Okay, is this page working properly now?
-It would appear so

@@ -37,3 +37,5 @@ Then all we need to add a row to the database is to `session.add(newRow)` the `I
 ## Medium-Scale Architecture
 
 This project uses a client/server/database architectural framework that is very common for web apps. I worked primarily on the backend, with the two major components being the database and the server. The database uses MariaDB to organize and store all the data we serve, as well as making searching the data easy. The server runs on Python using FastAPI and Pydantic to communicate with the frontend and sqlalchemy to communicate with the database. When the frontend makes an HTTP request, the server receives it and translates it to a SQL query which is sent to the database. The database then sends a SQL result back to the server, which translates the response to an HTTP response that can be sent to and read by the front end.
+
+![Basic architecture diagram](Architecture%20Diagram.png)
